@@ -88,6 +88,17 @@
         <item>@string/hardware_keys_action_partial_screenshot</item>
     </string-array>
 
+    <!-- Edge long swipe only exposes the actions that make sense on a screen edge -->
+    <string-array name="edge_long_swipe_action_entries" translatable="false">
+        <item>@string/hardware_keys_action_nothing</item>
+        <item>@string/edge_long_swipe_action_sidebar</item>
+    </string-array>
+
+    <string-array name="edge_long_swipe_action_values" translatable="false">
+        <item>0</item>
+        <item>14</item>
+    </string-array>
+
     <string-array name="hardware_keys_action_values" translatable="false">
         <item>0</item>
         <item>1</item>

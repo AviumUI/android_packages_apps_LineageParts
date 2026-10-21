@@ -242,6 +242,8 @@ public class ButtonSettings extends SettingsPreferenceFragment
 
         // Edge long swipe gesture
         mEdgeLongSwipeAction = initList(KEY_EDGE_LONG_SWIPE, edgeLongSwipeAction);
+        mEdgeLongSwipeAction.setEntries(R.array.edge_long_swipe_action_entries);
+        mEdgeLongSwipeAction.setEntryValues(R.array.edge_long_swipe_action_values);
 
         // Hardware key disabler
         if (isKeyDisablerSupported(getActivity())) {
@@ -520,8 +522,8 @@ public class ButtonSettings extends SettingsPreferenceFragment
         mNavigationAppSwitchLongPressAction.setEntries(actionEntries);
         mNavigationAppSwitchLongPressAction.setEntryValues(actionValues);
 
-        mEdgeLongSwipeAction.setEntries(actionEntries);
-        mEdgeLongSwipeAction.setEntryValues(actionValues);
+        // mEdgeLongSwipeAction uses its own arrays (see button_settings.xml): the edge long
+        // swipe only offers the actions that make sense on a screen edge.
     }
 
     @Override

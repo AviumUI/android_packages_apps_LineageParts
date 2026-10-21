@@ -6,4 +6,5 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="live_display_color_profile_preview">顏色預覽</string>
+    <string name="edge_long_swipe_action_sidebar">開啟側邊欄</string>
 </resources>
